@@ -136,6 +136,6 @@ Conduta: [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
 ## Licença
 
-[Apache-2.0](LICENSE). Use, modifique e distribua — inclusive
+Core público open source, contribuição à comunidade: [Apache-2.0](LICENSE), licença permissiva. Use, modifique e distribua — inclusive
 comercialmente — mantendo licença, atribuição e marcação de arquivos
 modificados. Veja também [`NOTICE`](NOTICE).
