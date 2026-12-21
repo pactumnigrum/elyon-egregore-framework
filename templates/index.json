@@ -1,0 +1,3 @@
+{
+  "specs": [{"code":"EX-01","human_name":"Exemplo de componente","spec":"EX-01-exemplo.md","owner":"voce","state":"active","tests":["tests/test_exemplo.py"],"evidence":""}]
+}
