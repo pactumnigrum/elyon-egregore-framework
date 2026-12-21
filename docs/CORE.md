@@ -258,3 +258,10 @@ instrução já dada. Número sem decisão que ele alimenta sai do painel.
 
 ---
 
+
+## Regra do commit revertível (Elias, 2026-12-20)
+Toda alteração EEF nasce em commit pequeno, revisável e revertível:
+verificar antes (testes + egregore-check), incluir no core o que for
+regra do método (adaptador nunca guarda regra do núcleo), mensagem
+código + nome humano. Reverter um commit nunca apaga spec/índice
+consolidado; regressão de funcionalidade consolidada bloqueia merge.
